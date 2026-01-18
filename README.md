@@ -55,3 +55,14 @@ Instead, each element (called node) is an object that points to another object. 
     <td>O(1) as just have to adjust the pointers. </td>
   </tr>
 </table>
+
+<h2>☆ Key Terminology</h2>
+
+<ol>
+  <li>head</li>
+  <blockquote>The entry point of a linked list.</blockquote>
+  <li>tail</li>
+  <blockquote>The last node of a linked list.</blockquote>
+  <li>null</li>
+  <blockquote>This pointer marks the end of the list, or simply means that there is no next node. </blockquote>
+</ol>
