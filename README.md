@@ -1,12 +1,12 @@
-# DSA-LinkedList
+<h1 align="center">DSA-LinkedList</h1>
 Contains all the info, implementation and a good number of problems. 
 
-<h2> What exactly is a Linked List? </h2>
+<h2>☆ What exactly is a Linked List? </h2>
 
 <p>Linked Lists are linear data structures that are not stored in contiguous memory locations, unlike arrays. 
 Instead, each element (called node) is an object that points to another object. </p>
 
-<h2>The Anatomy of a Node</h2>
+<h2>☆ The Anatomy of a Node</h2>
 
 <p>Each <strong>node</strong> in a linked list consists of two main things, which are: </p>
 <ul>
@@ -14,7 +14,7 @@ Instead, each element (called node) is an object that points to another object. 
   <li>Next: A reference to the next node stored in memory. </li>
 </ul>
 
-<h2>Types Of Linked List</h2>
+<h2>☆ Types Of Linked List</h2>
 
 <p>There are three main types of linked list, namely:</p>
 <ol>
@@ -26,7 +26,7 @@ Instead, each element (called node) is an object that points to another object. 
   <blockquote>A doubly linked list in which the start and the end node are connected.</blockquote>
 </ol>
 
-<h2>How it differs from an Array?</h2>
+<h2>☆ How it differs from an Array?</h2>
 
 <table>
   <tr>
